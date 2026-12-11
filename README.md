@@ -2,16 +2,16 @@
 
 # Ángel Soler
 
-**Aprendizaje automático · Visión artificial · Análisis de audio**
+**Inteligencia artificial · Datos · Desarrollo web**
 
 [![Correo](https://img.shields.io/badge/angel.soler.encinas%40gmail.com-2a78d6?logo=gmail&logoColor=white)](mailto:angel.soler.encinas@gmail.com)
 ![Málaga, España · en remoto](https://img.shields.io/badge/Málaga%2C_España-en_remoto-52514e?logo=googlemaps&logoColor=white)
 
 </div>
 
-Desarrollo proyectos de **aprendizaje automático**, **visión artificial** y **análisis de audio** en Python, desde los datos hasta una demo que cualquiera puede probar. Estudio Ingeniería de Sonido e Imagen en la Universidad de Málaga y busco **prácticas en IA o ciencia de datos, en remoto**.
+Aquí publico los proyectos que voy haciendo: modelos de aprendizaje automático, análisis de audio y de imagen, un pipeline de datos y alguna aplicación web. La mayoría están en Python y cada uno tiene una demo que se puede probar sin instalar nada.
 
-*Machine learning, computer vision and audio analysis projects in Python, each with a working demo. Looking for a remote AI or data science internship*
+*Machine learning, audio and image analysis, a data pipeline and a few web apps, mostly in Python. Each one has a demo you can try.*
 
 ## Proyectos destacados
 
@@ -106,7 +106,7 @@ Desarrollo proyectos de **aprendizaje automático**, **visión artificial** y **
 <details>
 <summary><b>In English</b></summary>
 
-I build machine learning, computer vision and audio analysis projects in Python, from the data to a demo anyone can try. I study Sound and Image Engineering at the University of Málaga and I'm looking for a remote AI or data science internship from February 2027.
+This is where I publish the projects I build: machine learning, audio and image analysis, a data pipeline and a few web apps, mostly in Python. Each one has a demo anyone can try.
 
 - **Audio tampering detector** (final degree project, graded 9.0/10): locates splices in voice recordings and generates a forensic PDF report with the audio's SHA-256 hash. ROC-AUC 0.72 with speaker-grouped cross-validation, after finding and fixing a data leak, and 0.99 when the inserted segment comes from a different acoustic environment.
 - **Handwritten digit recognition:** seven methods compared on MNIST, from SSIM templates to a CNN. 99.4% test accuracy and 98.9% on rotated and shifted digits (82.5% for a LeNet trained without data augmentation), with a real-time webcam demo and a Streamlit app running on ONNX Runtime.
