@@ -17,7 +17,7 @@ Desarrollo proyectos de **aprendizaje automático**, **visión artificial** y **
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://tfg-audio-splicing-demo.streamlit.app/"><img src="img/tfg.png" alt="La demo del detector marcando una grabación como manipulada"></a>
       <h3><a href="https://github.com/AngelorumCSE/tfg-audio-splicing-demo">Detector de manipulaciones de audio</a></h3>
       <p>Detecta y localiza empalmes en grabaciones de voz y genera un informe pericial en PDF con el hash SHA-256 del audio. Trabajo Fin de Grado, calificado con un 9,0.</p>
@@ -25,7 +25,7 @@ Desarrollo proyectos de **aprendizaje automático**, **visión artificial** y **
       <p><sub>Python · librosa · scikit-learn · SHAP · Streamlit</sub></p>
       <p><a href="https://tfg-audio-splicing-demo.streamlit.app/"><b>Probar la demo</b></a> · <a href="https://github.com/AngelorumCSE/tfg-audio-splicing-demo">Código</a></p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://digitos-mnist.streamlit.app"><img src="img/digitos.png" alt="La web reconociendo la foto de un 4 escrito a mano"></a>
       <h3><a href="https://github.com/AngelorumCSE/reconocimiento-digitos-manuscritos">Reconocimiento de dígitos manuscritos</a></h3>
       <p>Siete métodos comparados en MNIST, de plantillas con SSIM a una red convolucional, y reconocimiento en directo con la webcam y en la web.</p>
@@ -33,7 +33,17 @@ Desarrollo proyectos de **aprendizaje automático**, **visión artificial** y **
       <p><sub>PyTorch · OpenCV · ONNX Runtime · Streamlit</sub></p>
       <p><a href="https://digitos-mnist.streamlit.app"><b>Probar la demo</b></a> · <a href="https://github.com/AngelorumCSE/reconocimiento-digitos-manuscritos">Código</a></p>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://precios-carburantes.vercel.app"><img src="img/carburantes.png" alt="El DAG en Airflow con diez días cargados, todos en verde"></a>
+      <h3><a href="https://github.com/AngelorumCSE/precios-carburantes-pipeline">Pipeline de precios de carburantes</a></h3>
+      <p>ETL diario en Airflow que descarga los precios de todas las gasolineras de España, los valida y los carga en BigQuery, con una API REST en Flask para consultarlos.</p>
+      <p><b>Unas 11.500 gasolineras y 43.000 precios cada día.</b> Se ejecuta solo cada mañana y no cuesta nada: GitHub Actions, BigQuery y Vercel.</p>
+      <p><sub>Python · Airflow · BigQuery · S3 · Flask · Docker</sub></p>
+      <p><a href="https://precios-carburantes.vercel.app"><b>Probar la demo</b></a> · <a href="https://github.com/AngelorumCSE/precios-carburantes-pipeline">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://gasolineras-cercanas.vercel.app"><img src="img/gasolineras.png" alt="Resultados de una búsqueda de gasolineras en Málaga con el mapa"></a>
       <h3><a href="https://github.com/AngelorumCSE/gasolineras-cercanas">Gasolineras cercanas</a></h3>
       <p>Busca las gasolineras más baratas alrededor de un punto con los precios oficiales y las muestra en un mapa.</p>
@@ -65,6 +75,12 @@ Desarrollo proyectos de **aprendizaje automático**, **visión artificial** y **
 ![SHAP](https://img.shields.io/badge/SHAP-FF0D57)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 
+**Datos y backend**<br>
+![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?logo=apacheairflow&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?logo=googlebigquery&logoColor=white)
+![S3 con boto3](https://img.shields.io/badge/S3_(boto3)-569A31)
+![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
+
 **Programación**<br>
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
@@ -94,6 +110,7 @@ I build machine learning, computer vision and audio analysis projects in Python,
 
 - **Audio tampering detector** (final degree project, graded 9.0/10): locates splices in voice recordings and generates a forensic PDF report with the audio's SHA-256 hash. ROC-AUC 0.72 with speaker-grouped cross-validation, after finding and fixing a data leak, and 0.99 when the inserted segment comes from a different acoustic environment.
 - **Handwritten digit recognition:** seven methods compared on MNIST, from SSIM templates to a CNN. 99.4% test accuracy and 98.9% on rotated and shifted digits (82.5% for a LeNet trained without data augmentation), with a real-time webcam demo and a Streamlit app running on ONNX Runtime.
+- **Fuel price pipeline:** a daily Airflow ETL that downloads the prices of every petrol station in Spain, validates them and loads them into BigQuery, with a Flask REST API on top. It runs by itself every morning at no cost, on GitHub Actions, BigQuery and Vercel.
 - **Nearby petrol stations:** a React and Leaflet web app whose Vercel serverless function cuts a 12&nbsp;MB download to about 16&nbsp;KB per search.
 
 I also took part in a University of Málaga research project on attention in spoken English, which analysed EEG signals with MATLAB and AI, and I have a B2 level of English (Cambridge Linguaskill).
