@@ -26,6 +26,16 @@ Aquí publico los proyectos que voy haciendo: modelos de aprendizaje automático
       <p><a href="https://tfg-audio-splicing-demo.streamlit.app/"><b>Probar la demo</b></a> · <a href="https://github.com/AngelorumCSE/tfg-audio-splicing-demo">Código</a></p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://inspeccion-piezas.vercel.app"><img src="img/piezas.png" alt="La demo marcando como defectuosa la foto de una pieza con rebabas"></a>
+      <h3><a href="https://github.com/AngelorumCSE/inspeccion-piezas">Detector de defectos en piezas de fundición</a></h3>
+      <p>Una ResNet18 que mira la foto de una pieza de fundición y dice si tiene defectos, servida con una API en Flask que funciona sin PyTorch.</p>
+      <p><b>155 de 156 defectuosas detectadas y ninguna falsa alarma</b> en 260 fotos de prueba, tras descubrir que la partición oficial del conjunto tenía fuga de datos.</p>
+      <p><sub>PyTorch · OpenCV · ONNX Runtime · Flask · Docker</sub></p>
+      <p><a href="https://inspeccion-piezas.vercel.app"><b>Probar la demo</b></a> · <a href="https://github.com/AngelorumCSE/inspeccion-piezas">Código</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://digitos-mnist.streamlit.app"><img src="img/digitos.png" alt="La web reconociendo la foto de un 4 escrito a mano"></a>
       <h3><a href="https://github.com/AngelorumCSE/reconocimiento-digitos-manuscritos">Reconocimiento de dígitos manuscritos</a></h3>
       <p>Siete métodos comparados en MNIST, de plantillas con SSIM a una red convolucional, y reconocimiento en directo con la webcam y en la web.</p>
@@ -33,8 +43,6 @@ Aquí publico los proyectos que voy haciendo: modelos de aprendizaje automático
       <p><sub>PyTorch · OpenCV · ONNX Runtime · Streamlit</sub></p>
       <p><a href="https://digitos-mnist.streamlit.app"><b>Probar la demo</b></a> · <a href="https://github.com/AngelorumCSE/reconocimiento-digitos-manuscritos">Código</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://precios-carburantes.vercel.app"><img src="img/carburantes.png" alt="El DAG en Airflow con diez días cargados, todos en verde"></a>
       <h3><a href="https://github.com/AngelorumCSE/precios-carburantes-pipeline">Pipeline de precios de carburantes</a></h3>
@@ -43,8 +51,12 @@ Aquí publico los proyectos que voy haciendo: modelos de aprendizaje automático
       <p><sub>Python · Airflow · BigQuery · S3 · Flask · Docker</sub></p>
       <p><a href="https://precios-carburantes.vercel.app"><b>Probar la demo</b></a> · <a href="https://github.com/AngelorumCSE/precios-carburantes-pipeline">Código</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://gasolineras-cercanas.vercel.app"><img src="img/gasolineras.png" alt="Resultados de una búsqueda de gasolineras en Málaga con el mapa"></a>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/AngelorumCSE/gasolineras-cercanas">Gasolineras cercanas</a></h3>
       <p>Busca las gasolineras más baratas alrededor de un punto con los precios oficiales y las muestra en un mapa.</p>
       <p><b>De 12&nbsp;MB a unos 16&nbsp;KB</b> por búsqueda: una función serverless descarga solo las provincias que tocan el radio.</p>
@@ -109,6 +121,7 @@ Aquí publico los proyectos que voy haciendo: modelos de aprendizaje automático
 This is where I publish the projects I build: machine learning, audio and image analysis, a data pipeline and a few web apps, mostly in Python. Each one has a demo anyone can try.
 
 - **Audio tampering detector** (final degree project, graded 9.0/10): locates splices in voice recordings and generates a forensic PDF report with the audio's SHA-256 hash. ROC-AUC 0.72 with speaker-grouped cross-validation, after finding and fixing a data leak, and 0.99 when the inserted segment comes from a different acoustic environment.
+- **Casting defect detector:** a ResNet18 fine-tuned with PyTorch on real factory photos, exported to ONNX and served by a Flask API that runs without PyTorch. It finds 155 of 156 defective parts with no false alarms on 260 test photos, after finding out that the dataset's official split leaked: its test photos were copies of training photos.
 - **Handwritten digit recognition:** seven methods compared on MNIST, from SSIM templates to a CNN. 99.4% test accuracy and 98.9% on rotated and shifted digits (82.5% for a LeNet trained without data augmentation), with a real-time webcam demo and a Streamlit app running on ONNX Runtime.
 - **Fuel price pipeline:** a daily Airflow ETL that downloads the prices of every petrol station in Spain, validates them and loads them into BigQuery, with a Flask REST API on top. It runs by itself every morning at no cost, on GitHub Actions, BigQuery and Vercel.
 - **Nearby petrol stations:** a React and Leaflet web app whose Vercel serverless function cuts a 12&nbsp;MB download to about 16&nbsp;KB per search.
