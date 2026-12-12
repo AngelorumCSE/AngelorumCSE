@@ -9,9 +9,9 @@
 
 </div>
 
-Aquí publico los proyectos que voy haciendo: modelos de aprendizaje automático, análisis de audio y de imagen, un pipeline de datos y alguna aplicación web. La mayoría están en Python y cada uno tiene una demo que se puede probar sin instalar nada.
+Aquí publico los proyectos que voy haciendo: modelos de aprendizaje automático, análisis de audio y de imagen, un pipeline de datos, un agente de voz y alguna aplicación web. La mayoría están en Python y casi todos tienen una demo que se puede probar sin instalar nada.
 
-*Machine learning, audio and image analysis, a data pipeline and a few web apps, mostly in Python. Each one has a demo you can try.*
+*Machine learning, audio and image analysis, a data pipeline, a voice agent and a few web apps, mostly in Python. Most of them have a demo you can try.*
 
 ## Proyectos destacados
 
@@ -55,13 +55,19 @@ Aquí publico los proyectos que voy haciendo: modelos de aprendizaje automático
   <tr>
     <td width="50%" valign="top">
       <a href="https://gasolineras-cercanas.vercel.app"><img src="img/gasolineras.png" alt="Resultados de una búsqueda de gasolineras en Málaga con el mapa"></a>
-    </td>
-    <td width="50%" valign="top">
       <h3><a href="https://github.com/AngelorumCSE/gasolineras-cercanas">Gasolineras cercanas</a></h3>
       <p>Busca las gasolineras más baratas alrededor de un punto con los precios oficiales y las muestra en un mapa.</p>
       <p><b>De 12&nbsp;MB a unos 16&nbsp;KB</b> por búsqueda: una función serverless descarga solo las provincias que tocan el radio.</p>
       <p><sub>React · Leaflet · Node.js en Vercel · GitHub Actions</sub></p>
       <p><a href="https://gasolineras-cercanas.vercel.app"><b>Probar la demo</b></a> · <a href="https://github.com/AngelorumCSE/gasolineras-cercanas">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AngelorumCSE/agente-voz-soporte"><img src="img/agente.png" alt="El agente busca en la documentación y contesta el precio de la fibra de seiscientos megas"></a>
+      <h3><a href="https://github.com/AngelorumCSE/agente-voz-soporte">Agente de voz de soporte</a></h3>
+      <p>Atiende por voz a los clientes de una operadora inventada: contesta con la documentación de la empresa y abre una incidencia cuando no encuentra la respuesta. El agente está en ElevenLabs y la API, en AWS Lambda.</p>
+      <p><b>17 de 20 preguntas de prueba</b> sacan la página correcta entre los tres primeros fragmentos con embeddings de Titan, frente a 14 con búsqueda por palabras. Todo corre en planes gratuitos de ElevenLabs y AWS.</p>
+      <p><sub>Python · ElevenLabs · AWS Lambda · Bedrock · DynamoDB · AWS SAM</sub></p>
+      <p><a href="https://github.com/AngelorumCSE/agente-voz-soporte"><b>Código</b></a></p>
     </td>
   </tr>
 </table>
@@ -86,12 +92,16 @@ Aquí publico los proyectos que voy haciendo: modelos de aprendizaje automático
 ![librosa](https://img.shields.io/badge/librosa-4B8BBE)
 ![SHAP](https://img.shields.io/badge/SHAP-FF0D57)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![Amazon Bedrock](https://img.shields.io/badge/Amazon_Bedrock-01A88D)
+![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?logo=elevenlabs&logoColor=white)
 
 **Datos y backend**<br>
 ![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?logo=apacheairflow&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?logo=googlebigquery&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
 ![S3 con boto3](https://img.shields.io/badge/S3_(boto3)-569A31)
+![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6)
 ![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
 
 **Programación**<br>
@@ -119,13 +129,14 @@ Aquí publico los proyectos que voy haciendo: modelos de aprendizaje automático
 <details>
 <summary><b>In English</b></summary>
 
-This is where I publish the projects I build: machine learning, audio and image analysis, a data pipeline and a few web apps, mostly in Python. Each one has a demo anyone can try.
+This is where I publish the projects I build: machine learning, audio and image analysis, a data pipeline, a voice agent and a few web apps, mostly in Python. Most of them have a demo anyone can try.
 
 - **Audio tampering detector** (final degree project, graded 9.0/10): locates splices in voice recordings and generates a forensic PDF report with the audio's SHA-256 hash. ROC-AUC 0.72 with speaker-grouped cross-validation, after finding and fixing a data leak, and 0.99 when the inserted segment comes from a different acoustic environment.
 - **Casting defect detector:** a ResNet18 fine-tuned with PyTorch on real industrial photos, exported to ONNX and served by a Flask API that runs without PyTorch. It finds 155 of 156 defective parts with no false alarms on 260 test photos, after finding out that the dataset's official split leaked: its test photos were copies of training photos.
 - **Handwritten digit recognition:** seven methods compared on MNIST, from SSIM templates to a CNN. 99.4% test accuracy and 98.9% on rotated and shifted digits (82.5% for a LeNet trained without data augmentation), with a real-time webcam demo and a Streamlit app running on ONNX Runtime.
 - **Radar de carburantes:** a daily Airflow ETL that downloads the prices of every petrol station in Spain, validates them and loads them into BigQuery, with a Flask REST API on top and a MongoDB geospatial search for nearby stations. It runs by itself every morning at no cost, on GitHub Actions, BigQuery, MongoDB Atlas and Vercel.
 - **Nearby petrol stations:** a React and Leaflet web app whose Vercel serverless function cuts a 12&nbsp;MB download to about 16&nbsp;KB per search.
+- **Voice support agent:** an ElevenLabs voice agent for a made-up fibre and mobile operator. It answers from the company's documentation and opens a ticket when the answer isn't there, through an API on AWS Lambda with Titan embeddings on Bedrock and DynamoDB. With embeddings, the right page comes up in the top three for 17 of 20 test questions, against 14 with keyword search.
 
 I also took part in a University of Málaga research project on attention in spoken English, which analysed EEG signals with MATLAB and AI, and I have a B2 level of English (Cambridge Linguaskill).
 
