@@ -9,23 +9,23 @@
 
 </div>
 
-Soy ingeniero informático y ahora curso el Máster en Inteligencia Artificial de la UNIR. Aquí están mis proyectos: un agente de voz que contesta con la documentación de una empresa, un mapa de gasolineras que se actualiza solo cada mañana y varios modelos de imagen y de audio. Casi todos tienen una demo que se abre en el navegador, sin instalar nada.
+Soy ingeniero informático y ahora curso el Máster en Inteligencia Artificial de la UNIR. Aquí están mis proyectos: un agente de soporte, por voz y por chat, que contesta con la documentación de una empresa, un mapa de gasolineras que se actualiza solo cada mañana y varios modelos de imagen y de audio. Casi todos tienen una demo que se abre en el navegador, sin instalar nada.
 
-*AI engineer in Málaga, Spain. A voice agent with RAG, a daily data pipeline and a few image and audio models, mostly in Python. [Read this in English](#in-english).*
+*AI engineer in Málaga, Spain. A voice and chat support agent with RAG, a daily data pipeline and a few image and audio models, mostly in Python. [Read this in English](#in-english).*
 
 ## Proyectos
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/AngelorumCSE/agente-voz-soporte#una-conversación"><img src="img/agente.png" alt="El agente busca en la documentación y contesta el precio de la fibra de seiscientos megas"></a>
+      <a href="https://asistente-tervalia.vercel.app"><img src="img/agente.png" alt="El chat explica cómo tener internet en Nueva York y cuánto cuesta"></a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/AngelorumCSE/agente-voz-soporte">Agente de voz de soporte</a></h3>
-      <p>Atiende por voz a los clientes de una operadora inventada. Busca la respuesta en la documentación de la empresa (RAG) y, si no la encuentra, abre una incidencia llamando a una API en AWS Lambda.</p>
-      <p><b>En 17 de 20 preguntas</b>, la página correcta sale entre los tres primeros resultados con embeddings de Titan; buscando por palabras, en 14. El primer prompt pasó 13 de las 15 simulaciones evaluadas, y de los dos fallos salió el segundo.</p>
-      <p><sub>Python · ElevenLabs · Amazon Bedrock · AWS Lambda · DynamoDB · AWS SAM</sub></p>
-      <p><a href="https://github.com/AngelorumCSE/agente-voz-soporte#una-conversación"><b>Ver una conversación</b></a> · <a href="https://github.com/AngelorumCSE/agente-voz-soporte">Código</a></p>
+      <h3><a href="https://github.com/AngelorumCSE/agente-voz-soporte">Agente de soporte, por voz y por chat</a></h3>
+      <p>Atiende a los clientes de una operadora inventada. Busca la respuesta en la documentación de la empresa (RAG) y, si no la encuentra, abre una incidencia. El de voz usa ElevenLabs y una API en AWS Lambda; el chat está hecho con LangChain y FastAPI.</p>
+      <p><b>En 18 de 20 preguntas</b>, la búsqueda del chat trae la página correcta entre los tres primeros resultados. La del agente de voz, en 17; buscando por palabras, en 14. El primer prompt de voz pasó 13 de las 15 simulaciones evaluadas, y de los dos fallos salió el segundo.</p>
+      <p><sub>Python · LangChain · FastAPI · ElevenLabs · Amazon Bedrock · AWS Lambda · DynamoDB</sub></p>
+      <p><a href="https://asistente-tervalia.vercel.app"><b>Probar el chat</b></a> · <a href="https://github.com/AngelorumCSE/agente-voz-soporte#una-conversación">Ver una conversación por voz</a> · <a href="https://github.com/AngelorumCSE/agente-voz-soporte">Código</a></p>
     </td>
   </tr>
   <tr>
@@ -80,6 +80,7 @@ Soy ingeniero informático y ahora curso el Máster en Inteligencia Artificial d
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
 **Inteligencia artificial**<br>
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)
 ![Amazon Bedrock](https://img.shields.io/badge/Amazon_Bedrock-01A88D)
 ![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?logo=elevenlabs&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
@@ -132,7 +133,7 @@ Soy ingeniero informático y ahora curso el Máster en Inteligencia Artificial d
 
 I'm a computer engineer based in Málaga, Spain, currently taking a master's degree in Artificial Intelligence at UNIR. These are my projects, and most of them have a demo you can open in the browser.
 
-- **[Voice support agent](https://github.com/AngelorumCSE/agente-voz-soporte):** an ElevenLabs voice agent for a made-up fibre and mobile operator. It answers from the company's documentation and opens a ticket when the answer isn't there, through an API on AWS Lambda with Titan embeddings on Bedrock and DynamoDB. With embeddings, the right page comes up in the top three for 17 of 20 test questions, against 14 with keyword search.
+- **[Support agent, by voice and chat](https://github.com/AngelorumCSE/agente-voz-soporte):** an ElevenLabs voice agent for a made-up fibre and mobile operator. It answers from the company's documentation and opens a ticket when the answer isn't there, through an API on AWS Lambda with Titan embeddings on Bedrock and DynamoDB. There is also a [text chat you can try](https://asistente-tervalia.vercel.app), built with LangChain and FastAPI. Its search puts the right page in the top three for 18 of 20 test questions, against 14 with keyword search.
 - **[Radar de carburantes](https://github.com/AngelorumCSE/radar-carburantes):** a React map of the cheapest petrol stations around you, with the daily price history of each one. Every morning an Airflow ETL downloads the prices of every station in Spain, validates them and loads them into BigQuery, and a FastAPI service exposes them, with a MongoDB geospatial search for nearby stations. It runs by itself at no cost.
 - **[Casting defect detector](https://github.com/AngelorumCSE/inspeccion-piezas):** a ResNet18 fine-tuned with PyTorch on real industrial photos, exported to ONNX and served by a FastAPI app that runs without PyTorch. It finds 155 of 156 defective parts with no false alarms on 260 test photos, after finding out that the dataset's official split leaked: its test photos were copies of training photos.
 - **[Audio tampering detector](https://github.com/AngelorumCSE/tfg-audio-splicing-demo)** (final degree project, graded 9.0/10): locates splices in voice recordings and generates a forensic PDF report with the audio's SHA-256 hash. ROC-AUC 0.72 with speaker-grouped cross-validation, after finding and fixing a data leak, and 0.99 when the inserted segment comes from a different acoustic environment.
