@@ -40,7 +40,7 @@ El chat está hecho con LangChain, LangGraph y FastAPI. La versión por voz usa 
 
 Un mapa con las gasolineras más baratas cerca de ti y el precio de cada una día a día.
 
-**Unas 11.500 gasolineras y 43.000 precios al día.** Cada mañana, un proceso en Airflow recoge los precios oficiales, comprueba que están bien y los guarda en BigQuery. Funciona solo y no cuesta nada.
+**Unas 11.500 gasolineras y 43.000 precios al día.** Cada día, un proceso en Airflow recoge los precios oficiales, comprueba que están bien y los guarda en BigQuery. Funciona solo y no cuesta nada.
 
 ![Airflow](https://img.shields.io/badge/Airflow-017CEE?logo=apacheairflow&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?logo=googlebigquery&logoColor=white)
@@ -134,7 +134,7 @@ Escribe un número en un papel, hazle una foto y te dice cuál es. También func
 I build AI and data projects, mostly in Python, from Málaga, Spain. The projects are in Spanish, but you can try all of them in the browser.
 
 - **[Support assistant](https://github.com/AngelorumCSE/agente-voz-soporte)** ([try it](https://asistente-tervalia.vercel.app)). Answers customers from the company docs and files a ticket when the answer is not there. A chat with LangChain, LangGraph and FastAPI, and a voice agent with ElevenLabs and AWS Lambda.
-- **[Fuel price map](https://github.com/AngelorumCSE/radar-carburantes)** ([try it](https://precios-carburantes.vercel.app)). The cheapest petrol stations around you. Airflow loads 43,000 official prices into BigQuery every morning.
+- **[Fuel price map](https://github.com/AngelorumCSE/radar-carburantes)** ([try it](https://precios-carburantes.vercel.app)). The cheapest petrol stations around you. Airflow loads 43,000 official prices into BigQuery every day.
 - **[Casting defect detector](https://github.com/AngelorumCSE/inspeccion-piezas)** ([try it](https://inspeccion-piezas.vercel.app)). A ResNet18 that finds 155 of 156 defective parts with no false alarms.
 - **[Audio tampering detector](https://github.com/AngelorumCSE/tfg-audio-splicing-demo)** ([try it](https://tfg-audio-splicing-demo.streamlit.app/)). Finds pieces of another recording pasted into a voice recording.
 - **[Handwritten digits](https://github.com/AngelorumCSE/reconocimiento-digitos-manuscritos)** ([try it](https://digitos-mnist.streamlit.app)). A small PyTorch network, right on 99.3% of unseen digits.
