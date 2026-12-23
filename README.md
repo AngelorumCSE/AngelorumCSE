@@ -9,7 +9,7 @@
 
 </div>
 
-Soy ingeniero informático y ahora curso el Máster en Inteligencia Artificial de la UNIR. Aquí están mis proyectos: un agente de voz que contesta con la documentación de una empresa, un ETL que se ejecuta solo cada mañana y varios modelos de imagen y de audio. Casi todos tienen una demo que se abre en el navegador, sin instalar nada.
+Soy ingeniero informático y ahora curso el Máster en Inteligencia Artificial de la UNIR. Aquí están mis proyectos: un agente de voz que contesta con la documentación de una empresa, un mapa de gasolineras que se actualiza solo cada mañana y varios modelos de imagen y de audio. Casi todos tienen una demo que se abre en el navegador, sin instalar nada.
 
 *AI engineer in Málaga, Spain. A voice agent with RAG, a daily data pipeline and a few image and audio models, mostly in Python. [Read this in English](#in-english).*
 
@@ -30,12 +30,12 @@ Soy ingeniero informático y ahora curso el Máster en Inteligencia Artificial d
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://gasolineras-cercanas.vercel.app"><img src="img/gasolineras.png" alt="Resultados de una búsqueda de gasolineras en Málaga con el mapa"></a>
-      <h3><a href="https://github.com/AngelorumCSE/radar-carburantes">Radar de carburantes</a> y <a href="https://github.com/AngelorumCSE/gasolineras-cercanas">Gasolineras cercanas</a></h3>
-      <p>Cada mañana, un ETL en Airflow recoge los precios de todas las gasolineras de España, los comprueba y los carga en BigQuery, y una API los sirve. Aparte, una web en React enseña en un mapa las más baratas que tienes cerca.</p>
+      <a href="https://precios-carburantes.vercel.app"><img src="img/carburantes.png" alt="Mapa de Madrid con el precio de cada gasolinera y, al lado, el histórico de la más barata"></a>
+      <h3><a href="https://github.com/AngelorumCSE/radar-carburantes">Radar de carburantes</a></h3>
+      <p>Un mapa con las gasolineras más baratas cerca de ti y el precio de cada una día a día. Los datos los recoge cada mañana un ETL en Airflow, que los comprueba y los carga en BigQuery, y la web los pide a una API en FastAPI.</p>
       <p><b>Unas 11.500 gasolineras y 43.000 precios al día</b>, sin pagar nada: todo corre en planes gratuitos.</p>
-      <p><sub>Python · Airflow · BigQuery · MongoDB · S3 · Flask · Docker · React</sub></p>
-      <p><a href="https://gasolineras-cercanas.vercel.app"><b>Abrir el mapa</b></a> · <a href="https://precios-carburantes.vercel.app"><b>Probar la API</b></a> · Código: <a href="https://github.com/AngelorumCSE/radar-carburantes">Radar</a> y <a href="https://github.com/AngelorumCSE/gasolineras-cercanas">mapa</a></p>
+      <p><sub>Python · Airflow · BigQuery · MongoDB · S3 · FastAPI · Docker · React</sub></p>
+      <p><a href="https://precios-carburantes.vercel.app"><b>Abrir el mapa</b></a> · <a href="https://precios-carburantes.vercel.app/docs"><b>Probar la API</b></a> · <a href="https://github.com/AngelorumCSE/radar-carburantes">Código</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://inspeccion-piezas.vercel.app"><img src="img/piezas.png" alt="La demo marcando como defectuosa la foto de una pieza con rebabas"></a>
@@ -133,8 +133,7 @@ Soy ingeniero informático y ahora curso el Máster en Inteligencia Artificial d
 I'm a computer engineer based in Málaga, Spain, currently taking a master's degree in Artificial Intelligence at UNIR. These are my projects, and most of them have a demo you can open in the browser.
 
 - **[Voice support agent](https://github.com/AngelorumCSE/agente-voz-soporte):** an ElevenLabs voice agent for a made-up fibre and mobile operator. It answers from the company's documentation and opens a ticket when the answer isn't there, through an API on AWS Lambda with Titan embeddings on Bedrock and DynamoDB. With embeddings, the right page comes up in the top three for 17 of 20 test questions, against 14 with keyword search.
-- **[Radar de carburantes](https://github.com/AngelorumCSE/radar-carburantes):** a daily Airflow ETL that downloads the prices of every petrol station in Spain, validates them and loads them into BigQuery, with a REST API on top and a MongoDB geospatial search for nearby stations. It runs by itself every morning at no cost.
-- **[Nearby petrol stations](https://github.com/AngelorumCSE/gasolineras-cercanas):** a React and Leaflet map of the cheapest stations around you. Its Vercel serverless function cuts a 12&nbsp;MB download to about 16&nbsp;KB per search.
+- **[Radar de carburantes](https://github.com/AngelorumCSE/radar-carburantes):** a React map of the cheapest petrol stations around you, with the daily price history of each one. Every morning an Airflow ETL downloads the prices of every station in Spain, validates them and loads them into BigQuery, and a FastAPI service exposes them, with a MongoDB geospatial search for nearby stations. It runs by itself at no cost.
 - **[Casting defect detector](https://github.com/AngelorumCSE/inspeccion-piezas):** a ResNet18 fine-tuned with PyTorch on real industrial photos, exported to ONNX and served by a FastAPI app that runs without PyTorch. It finds 155 of 156 defective parts with no false alarms on 260 test photos, after finding out that the dataset's official split leaked: its test photos were copies of training photos.
 - **[Audio tampering detector](https://github.com/AngelorumCSE/tfg-audio-splicing-demo)** (final degree project, graded 9.0/10): locates splices in voice recordings and generates a forensic PDF report with the audio's SHA-256 hash. ROC-AUC 0.72 with speaker-grouped cross-validation, after finding and fixing a data leak, and 0.99 when the inserted segment comes from a different acoustic environment.
 - **[Handwritten digit recognition](https://github.com/AngelorumCSE/reconocimiento-digitos-manuscritos):** seven methods compared on MNIST, from SSIM templates to a CNN. 99.4% test accuracy and 98.9% on rotated and shifted digits (82.5% for a LeNet trained without data augmentation), with a real-time webcam demo and a Streamlit app running on ONNX Runtime.
