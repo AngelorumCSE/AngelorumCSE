@@ -1,11 +1,11 @@
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="img/cabecera-movil.png">
-  <img src="img/cabecera.png" alt="Ángel Soler, ingeniero de IA. Mis proyectos se prueban en el navegador, sin instalar nada. Al lado, un chat que contesta cuánto cuesta la fibra, una pieza con defectos, el precio de una gasolinera, un 4 escrito a mano y una grabación manipulada">
+  <img src="img/cabecera.png" alt="Ángel Soler. Inteligencia artificial y datos. Mis proyectos se prueban en el navegador, sin instalar nada. Al lado, un chat que contesta cuánto cuesta la fibra, una pieza con defectos, el precio de una gasolinera, un 4 escrito a mano y una grabación manipulada">
 </picture>
 </p>
 
-Soy ingeniero informático y curso el Máster en Inteligencia Artificial de la UNIR. Programo sobre todo en Python. Estoy en Málaga y me puedes escribir a [angel.soler.encinas@gmail.com](mailto:angel.soler.encinas@gmail.com).
+Hago proyectos de inteligencia artificial y de datos, sobre todo con Python. Estoy en Málaga y me puedes escribir a [angel.soler.encinas@gmail.com](mailto:angel.soler.encinas@gmail.com).
 
 *[Read this in English](#in-english)*
 
@@ -77,7 +77,7 @@ Una red neuronal mira la foto de una pieza y dice si tiene defectos.
 
 ### [Detector de audios manipulados](https://github.com/AngelorumCSE/tfg-audio-splicing-demo)
 
-Dice si a una grabación de voz le han pegado un trozo de otra y en qué segundos está. Es mi Trabajo Fin de Grado, con un 9 de nota.
+Dice si a una grabación de voz le han pegado un trozo de otra y en qué segundos está.
 
 **Casi no falla cuando el trozo se grabó en otro sitio** (AUC de 0,99, donde 1 es perfecto y 0,5 es acertar por azar). Contando todos los casos, el AUC es de 0,72.
 
@@ -120,22 +120,22 @@ Escribe un número en un papel, hazle una foto y te dice cuál es. También func
 | **Nube** | AWS (Lambda, Bedrock, DynamoDB), Google Cloud (BigQuery) y Vercel |
 | **Pruebas y despliegue** | pytest, GitHub Actions y Docker |
 | **Web** | JavaScript, React, Node.js y Streamlit |
-| **En la carrera y el máster** | Java, C, C++ y MATLAB |
+| **Otros lenguajes** | Java, C, C++ y MATLAB |
 
 ## Más sobre mí
 
-- Colaboré en un proyecto de investigación de la Universidad de Málaga sobre la atención al escuchar inglés, en el que se analizaban señales del cerebro (EEG) con MATLAB e IA.
+- Colaboré en un proyecto de investigación sobre la atención al escuchar inglés, en el que se analizaban señales del cerebro (EEG) con MATLAB e IA.
 - Tercer puesto en el Vodafone Innovation Hub de 2022, un reto de programación por equipos.
 - Inglés B2 (Cambridge Linguaskill).
 
 ## In English
 
-I'm a computer engineer in Málaga, Spain, and I'm taking a master's degree in artificial intelligence. I mostly write Python. The projects are in Spanish, but you can try all of them in the browser.
+I build AI and data projects, mostly in Python, from Málaga, Spain. The projects are in Spanish, but you can try all of them in the browser.
 
 - **[Support assistant](https://github.com/AngelorumCSE/agente-voz-soporte)** ([try it](https://asistente-tervalia.vercel.app)). Answers customers from the company docs and files a ticket when the answer is not there. A chat with LangChain and FastAPI, and a voice agent with ElevenLabs and AWS Lambda.
 - **[Fuel price map](https://github.com/AngelorumCSE/radar-carburantes)** ([try it](https://precios-carburantes.vercel.app)). The cheapest petrol stations around you. Airflow loads 43,000 official prices into BigQuery every morning.
 - **[Casting defect detector](https://github.com/AngelorumCSE/inspeccion-piezas)** ([try it](https://inspeccion-piezas.vercel.app)). A ResNet18 that finds 155 of 156 defective parts with no false alarms.
-- **[Audio tampering detector](https://github.com/AngelorumCSE/tfg-audio-splicing-demo)** ([try it](https://tfg-audio-splicing-demo.streamlit.app/)). My final degree project. Finds pieces of another recording pasted into a voice recording.
+- **[Audio tampering detector](https://github.com/AngelorumCSE/tfg-audio-splicing-demo)** ([try it](https://tfg-audio-splicing-demo.streamlit.app/)). Finds pieces of another recording pasted into a voice recording.
 - **[Handwritten digits](https://github.com/AngelorumCSE/reconocimiento-digitos-manuscritos)** ([try it](https://digitos-mnist.streamlit.app)). A small PyTorch network, right on 99.3% of unseen digits.
 
 I have a B2 level of English (Cambridge Linguaskill).
