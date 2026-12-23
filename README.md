@@ -19,9 +19,10 @@ Atiende a los clientes de una operadora de fibra inventada. Contesta con la docu
 
 **En 52 de 60 preguntas de prueba encuentra el apartado que las contesta.** Buscando por palabras, en 30.
 
-El chat está hecho con LangChain y FastAPI. La versión por voz usa ElevenLabs y una API en AWS Lambda.
+El chat está hecho con LangChain, LangGraph y FastAPI. La versión por voz usa ElevenLabs y una API en AWS Lambda.
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?logo=langgraph&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900)
 ![Amazon Bedrock](https://img.shields.io/badge/Amazon_Bedrock-01A88D)
@@ -113,7 +114,7 @@ Escribe un número en un papel, hazle una foto y te dice cuál es. También func
 
 | Tema | Qué he usado |
 |---|---|
-| **Asistentes con IA** | LangChain, RAG, *tool calling*, embeddings y ElevenLabs, en el [asistente](https://github.com/AngelorumCSE/agente-voz-soporte) |
+| **Asistentes con IA** | LangChain, LangGraph, RAG, *tool calling*, embeddings y ElevenLabs, en el [asistente](https://github.com/AngelorumCSE/agente-voz-soporte) |
 | **Datos** | SQL, BigQuery, Airflow, pandas, MongoDB y S3, en el [Radar](https://github.com/AngelorumCSE/radar-carburantes) |
 | **APIs** | FastAPI (y antes Flask), en el [asistente](https://github.com/AngelorumCSE/agente-voz-soporte), el [Radar](https://github.com/AngelorumCSE/radar-carburantes) y las [piezas](https://github.com/AngelorumCSE/inspeccion-piezas) |
 | **Modelos** | PyTorch, scikit-learn, OpenCV y ONNX, en las [piezas](https://github.com/AngelorumCSE/inspeccion-piezas), los [dígitos](https://github.com/AngelorumCSE/reconocimiento-digitos-manuscritos) y el [audio](https://github.com/AngelorumCSE/tfg-audio-splicing-demo) |
@@ -132,7 +133,7 @@ Escribe un número en un papel, hazle una foto y te dice cuál es. También func
 
 I build AI and data projects, mostly in Python, from Málaga, Spain. The projects are in Spanish, but you can try all of them in the browser.
 
-- **[Support assistant](https://github.com/AngelorumCSE/agente-voz-soporte)** ([try it](https://asistente-tervalia.vercel.app)). Answers customers from the company docs and files a ticket when the answer is not there. A chat with LangChain and FastAPI, and a voice agent with ElevenLabs and AWS Lambda.
+- **[Support assistant](https://github.com/AngelorumCSE/agente-voz-soporte)** ([try it](https://asistente-tervalia.vercel.app)). Answers customers from the company docs and files a ticket when the answer is not there. A chat with LangChain, LangGraph and FastAPI, and a voice agent with ElevenLabs and AWS Lambda.
 - **[Fuel price map](https://github.com/AngelorumCSE/radar-carburantes)** ([try it](https://precios-carburantes.vercel.app)). The cheapest petrol stations around you. Airflow loads 43,000 official prices into BigQuery every morning.
 - **[Casting defect detector](https://github.com/AngelorumCSE/inspeccion-piezas)** ([try it](https://inspeccion-piezas.vercel.app)). A ResNet18 that finds 155 of 156 defective parts with no false alarms.
 - **[Audio tampering detector](https://github.com/AngelorumCSE/tfg-audio-splicing-demo)** ([try it](https://tfg-audio-splicing-demo.streamlit.app/)). Finds pieces of another recording pasted into a voice recording.
